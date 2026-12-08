@@ -4,10 +4,10 @@ Analysis scripts for the MSc thesis of Haymanot Berelie Berehan (Division of Hum
 
 The thesis compares observed and genotype-predicted DNA methylation in two cohorts of African and African American ancestry women, the Drakenstein Child Health Study (DCHS) and the Grady Trauma Project (GTP), and uses predicted methylation to remove the genetically regulated component before testing associations with childhood adversity. The four objectives are:
 
-1. Concordance and divergence between observed and predicted methylation, and selection of well-predicted CpGs
-2. Association between methylation and childhood adversity
-3. Biological pathways and functions of the top-ranked CpGs
-4. Mediation of the relationship between childhood adversity and health outcomes (antenatal BMI in DCHS)
+1. Evaluate concordance and divergence between observed and predicted methylation, and selection of well-predicted CpGs
+2. Determine the relationship between methylation status and childhood trauma exposure
+3. Identify biological pathways and functions associatyed with differntially methylated CpG sites
+4.Explore whether DNA methylation mediates the relationship between childhood adversity and health outcomes
 
 An additional analysis in DCHS relates top-ranked CpGs to the expression of nearby genes.
 
