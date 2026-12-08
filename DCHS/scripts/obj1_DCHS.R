@@ -1,6 +1,6 @@
 # =============================================================================
 # DCHS Objective 1: Concordance between observed and genotype-predicted
-# DNA methylation (see references/analysis-protocol.md section 2)
+# DNA methylation
 #
 # Input:  results/obj1_dchs_matched_obs_pred.rds
 #         (produced by DCHS_obs_pred_matching.R; CpG x sample matrices,
