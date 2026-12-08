@@ -7,7 +7,6 @@ The thesis compares observed and genotype-predicted DNA methylation in two cohor
 1. Evaluate concordance and divergence between observed and predicted methylation, and selection of well-predicted CpGs
 2. Determine the relationship between methylation status and childhood trauma exposure
 3. Identify biological pathways and functions associatyed with differntially methylated CpG sites
-   
 4.Explore whether DNA methylation mediates the relationship between childhood adversity and health outcomes
 
 An additional analysis in DCHS relates top-ranked CpGs to the expression of nearby genes.
