@@ -13,19 +13,6 @@
 # Predicted = Understanding Society genotype-predicted methylation, NOT
 #             bounded to 0-1
 #
-# SCALE-HANDLING DECISION (identical to DCHS, stated explicitly per protocol):
-# Pearson and Spearman correlation are invariant to the affine/monotonic
-# rescaling difference between the two measures, so both are computed on the
-# native (unscaled) values. Bland-Altman agreement and ICC are NOT
-# scale-invariant, so both are computed on per-CpG z-scored (mean 0, SD 1
-# across samples) observed and predicted values instead.
-#
-# Expected cost: matrix size depends on the final linked sample count (see
-# obj1_gtp_alignment_qc.csv from the harmonization step); GTP's raw inputs are
-# substantially larger than DCHS's (776,765 obs CpGs x 503 samples; 176,067
-# pred CpGs x 6,897 samples before matching), so allow more memory/time for
-# the harmonization step than DCHS needed. This script itself runs on the
-# already-matched, much smaller object.
 # =============================================================================
 
 library(data.table)
@@ -217,44 +204,6 @@ writeLines(well_predicted$CpG, file.path(results_dir, "obj1_concordance_gtp_well
 cat("Well-predicted CpGs (pearson_r >= 0.5):", nrow(well_predicted), "of", n_cpgs,
     sprintf("(%.1f%%)\n", 100 * nrow(well_predicted) / n_cpgs))
 
-# =============================================================================
-# 8. Interpretive notes required by protocol
-# =============================================================================
-
-notes <- c(
-  "GTP Objective 1 concordance -- interpretive notes",
-  paste("Analytic N:", n_samples, "samples,", n_cpgs, "matched CpGs"),
-  "",
-  "Scale handling: Pearson/Spearman computed on native scales (both are",
-  "invariant to the affine/monotonic difference between bounded observed beta",
-  "values and unbounded predicted values). Bland-Altman and ICC are computed",
-  "on per-CpG z-scored values because those methods are not scale-invariant;",
-  "results from them describe standardized/relative agreement, not agreement",
-  "in absolute methylation units.",
-  "",
-  "High correlation at a CpG does not establish biological equivalence between",
-  "observed and predicted methylation. The prediction model captures the",
-  "genetically determined component of methylation; agreement is expected to",
-  "be highest at CpGs under strong local genetic control (meQTLs) and poor",
-  "elsewhere -- that split is itself a finding, not noise to filter out.",
-  "",
-  "Ancestry caveat (bears directly on this research question, per the thesis",
-  "proposal): the Understanding Society / ARIES prediction models used here",
-  "were trained predominantly in European-ancestry cohorts. GTP is a",
-  "predominantly African American cohort (Atlanta). Differing LD structure",
-  "and allele frequencies mean the genetic component captured by the model is",
-  "not the same quantity across populations -- lower or more variable",
-  "concordance here is an expected consequence of ancestry mismatch between",
-  "training and application samples, not necessarily a data-quality problem.",
-  "",
-  "Sample-linkage note: predicted-methylation samples were matched to observed",
-  "samples via GTP_IDs.csv (GWAS_withDuplicates -> geno_sentrix -> EPIC_795).",
-  "Linker rows with duplicated EPIC_795/geno_sentrix, and geno_sentrix IDs that",
-  "were ambiguous (mapped to more than one column) in the raw predicted matrix,",
-  "were excluded rather than arbitrarily resolved -- see",
-  "obj1_gtp_alignment_qc.csv for exact counts."
-)
-writeLines(notes, file.path(results_dir, "obj1_concordance_gtp_notes.txt"))
 
 sessionInfo()
 cat("\nAll Objective 1 GTP concordance outputs written to:\n  ", results_dir, "\n  ", plots_dir, "\n")
