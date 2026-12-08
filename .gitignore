@@ -1,0 +1,40 @@
+# Only analysis scripts and repository documentation are tracked.
+# Data, results, plots and thesis documents stay out of version control.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+
+!/DCHS/
+!/GTP/
+!/META/
+/DCHS/*
+/GTP/*
+/META/*
+!/DCHS/scripts/
+!/GTP/scripts/
+!/META/scripts/
+/DCHS/scripts/*
+/GTP/scripts/*
+/META/scripts/*
+!/DCHS/scripts/*.R
+!/GTP/scripts/*.R
+!/META/scripts/*.R
+
+# Early and exploratory scripts not used for the thesis results
+/DCHS/scripts/DCHS_data_validation.R
+/GTP/scripts/GTP_data_validation.R
+/GTP/scripts/Gender_Filtering.R
+/GTP/scripts/SampleQC.R
+/GTP/scripts/probe_filtering.R
+/GTP/scripts/Linker.R
+/GTP/scripts/combat_check_GTP.R
+# Superseded by the *_setup_load_data.R scripts
+/DCHS/scripts/USoc_DCHS.R
+/GTP/scripts/USoc_GTP.R
+
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
