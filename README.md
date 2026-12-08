@@ -77,8 +77,6 @@ Most script headers state what must be run first, with the approximate memory us
 | Part C Figures S1-S3 | `DCHS/scripts/obj1_DCHS.R` |
 | Part C Figures S4-S6 | `GTP/scripts/obj1_GTP.R` |
 
-`TABLES.R` only reformats saved results, so it needs the outputs of the scripts listed above it in the running order, including `combat_check_GTP.R` for Table S14.
-
 ## Software
 
 R 4.5 or later. `install_needed_packages.R` installs the CRAN and Bioconductor packages used, including minfi, ewastools, sva, EpiDISH, limma, missMethyl, dmrff, mediation, edgeR and IlluminaHumanMethylationEPICanno.ilm10b4.hg19.
