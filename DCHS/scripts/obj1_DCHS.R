@@ -225,38 +225,6 @@ writeLines(well_predicted$CpG, file.path(results_dir, "obj1_concordance_dchs_wel
 cat("Well-predicted CpGs (pearson_r >= 0.5):", nrow(well_predicted), "of", n_cpgs,
     sprintf("(%.1f%%)\n", 100 * nrow(well_predicted) / n_cpgs))
 
-# =============================================================================
-# 8. Interpretive notes required by protocol (not a footnote -- carried
-#    through into any write-up of these results)
-# =============================================================================
-
-notes <- c(
-  "DCHS Objective 1 concordance -- interpretive notes",
-  paste("Analytic N:", n_samples, "samples,", n_cpgs, "matched CpGs"),
-  "",
-  "Scale handling: Pearson/Spearman computed on native scales (both are",
-  "invariant to the affine/monotonic difference between bounded observed beta",
-  "values and unbounded predicted values). Bland-Altman and ICC are computed",
-  "on per-CpG z-scored values because those methods are not scale-invariant;",
-  "results from them describe standardized/relative agreement, not agreement",
-  "in absolute methylation units.",
-  "",
-  "High correlation at a CpG does not establish biological equivalence between",
-  "observed and predicted methylation. The prediction model captures the",
-  "genetically determined component of methylation; agreement is expected to",
-  "be highest at CpGs under strong local genetic control (meQTLs) and poor",
-  "elsewhere -- that split is itself a finding, not noise to filter out.",
-  "",
-  "Ancestry caveat (bears directly on this research question, per the thesis",
-  "proposal): the Understanding Society / ARIES prediction models used here",
-  "were trained predominantly in European-ancestry cohorts. DCHS is an",
-  "African-ancestry (Drakenstein, South Africa) cohort. Differing LD structure",
-  "and allele frequencies mean the genetic component captured by the model is",
-  "not the same quantity across populations -- lower or more variable",
-  "concordance here is an expected consequence of ancestry mismatch between",
-  "training and application samples, not necessarily a data-quality problem."
-)
-writeLines(notes, file.path(results_dir, "obj1_concordance_dchs_notes.txt"))
 
 sessionInfo()
 cat("\nAll Objective 1 DCHS concordance outputs written to:\n  ", results_dir, "\n  ", plots_dir, "\n")
