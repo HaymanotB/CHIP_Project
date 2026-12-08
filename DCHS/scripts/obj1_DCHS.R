@@ -11,25 +11,6 @@
 # Predicted = Understanding Society genotype-predicted methylation,
 #             NOT bounded to 0-1 (QC-confirmed range -1.2448 to 2.4601)
 #
-# SCALE-HANDLING DECISION (stated explicitly per protocol requirement):
-# Pearson and Spearman correlation are invariant to the affine/monotonic
-# rescaling difference between the two measures, so both are computed on the
-# native (unscaled) values. Bland-Altman agreement and ICC are NOT
-# scale-invariant, so both are computed on per-CpG z-scored (mean 0, SD 1
-# across samples) observed and predicted values instead. This means the
-# BA/ICC results describe standardized/relative agreement across samples,
-# not agreement in absolute methylation units -- keep that distinction when
-# writing this up.
-#
-# Expected cost: two ~90MB CpG x sample matrices plus z-scored copies
-# (~350MB total), and two loops of ~122k iterations (correlation, then ICC).
-# This runs comfortably in a standard interactive session; no need to
-# request extra memory for this step.
-#
-# CONFIRMED RUN (2026-09-16): executed on HPC, outputs synced back via rsync
-# and numerically validated -- N=91 samples, 122,166 CpGs; per-CpG Pearson
-# mean r=0.105 (median 0.076); ICC(z-scored) mean=0.106 (median 0.077);
-# 5,130 CpGs retained at r>=0.5 (4.2%).
 # =============================================================================
 
 library(data.table)
