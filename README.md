@@ -41,6 +41,7 @@ Each cohort is processed separately, and the META scripts are run once both coho
 6. `obj1_GTP.R`: concordance (Objective 1)
 7. `obj2_GTP_EWAS.R`, then `obj2_GTP_DMR.R`, `obj2_GTP_POWER.R` and `obj2_GTP_PREDMETH.R` (Objective 2)
 8. `obj3_GTP_PATHWAY.R` (Objective 3)
+9. `combat_check_GTP.R`: genomic inflation under alternative batch-correction approaches (Table S14)
 
 **DCHS**
 
@@ -62,8 +63,21 @@ The DCHS methylation data were received normalised and quality controlled, so th
 2. `obj2_META_EWAS.R`, `obj2_META_DMR.R` and `obj2_META_PREDMETH.R`: fixed-effect meta-analyses
 3. `obj2_PLOTS.R` and `obj2_PREDMETH_PLOTS.R`: figures
 4. `obj3_META_PATHWAY.R`: pathway analysis of the meta-analysis
+5. `TABLES.R`: every table in Part B and Part C, written as CSV files to `META/results/tables`
 
 Most script headers state what must be run first, with the approximate memory use and run time.
+
+## Tables and figures
+
+| Output | Script |
+|---|---|
+| Part B Tables 1-5; Part C Tables S1-S14 | `META/scripts/TABLES.R` |
+| Part B Figures 1-4; Part C Figures S7-S10 | `META/scripts/obj2_PLOTS.R` |
+| Part B Figure 5; Part C Figure S11 | `DCHS/scripts/obj4_DCHS_PLOTS.R` |
+| Part C Figures S1-S3 | `DCHS/scripts/obj1_DCHS.R` |
+| Part C Figures S4-S6 | `GTP/scripts/obj1_GTP.R` |
+
+`TABLES.R` only reformats saved results, so it needs the outputs of the scripts listed above it in the running order, including `combat_check_GTP.R` for Table S14.
 
 ## Software
 

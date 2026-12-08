@@ -29,7 +29,6 @@
 /GTP/scripts/SampleQC.R
 /GTP/scripts/probe_filtering.R
 /GTP/scripts/Linker.R
-/GTP/scripts/combat_check_GTP.R
 # Superseded by the *_setup_load_data.R scripts
 /DCHS/scripts/USoc_DCHS.R
 /GTP/scripts/USoc_GTP.R
