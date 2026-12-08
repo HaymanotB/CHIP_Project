@@ -1,6 +1,6 @@
 # =============================================================================
 # GTP Objective 1: Concordance between observed and genotype-predicted
-# DNA methylation (see references/analysis-protocol.md section 2)
+# DNA methylation
 #
 # Same pipeline/metrics as obj1_DCHS.R, applied to GTP, per Haymanot's request
 # for cross-cohort consistency.
