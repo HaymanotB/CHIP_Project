@@ -27,8 +27,6 @@ GTP/scripts/    cohort-level scripts for GTP
 META/scripts/   descriptive statistics, meta-analyses and combined figures
 ```
 
-Scripts read from and write to `/scratch/brhhay001/<COHORT>/{data,results,plots}` on the UCT cluster. The paths near the top of each script need changing to run them elsewhere.
-
 ## Running order
 
 Each cohort is processed separately, and the META scripts are run once both cohorts are complete.
