@@ -3,7 +3,6 @@
 ## (GO) and gsameth (KEGG, Reactome) on the top 1,000 ranked CpGs with all tested CpGs as background (primary), the
 ## top 5,000 as sensitivity, and methylGSA methylglm on all CpG p-values (gene sets of 5-5,000 genes) as a rank-based
 ## sensitivity analysis. KEGG gene sets are downloaded from the KEGG REST service, so this needs internet access.
-## Memory: ~16 GB. Runtime ~30 min.
 
 rm(list = ls())
 gc()
