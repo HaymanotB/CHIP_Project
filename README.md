@@ -1,6 +1,6 @@
 # Biological effects of early adversity in diverse population groups
 
-Analysis scripts for the MSc thesis of Haymanot Berelie Berehan (Division of Human Genetics, University of Cape Town), supervised by A/Prof Shareefa Dalvie and Prof Nikolaos P. Daskalakis.
+Analysis scripts for the MSc thesis
 
 The thesis compares observed and genotype-predicted DNA methylation in two cohorts of African and African American ancestry women, the Drakenstein Child Health Study (DCHS) and the Grady Trauma Project (GTP), and uses predicted methylation to remove the genetically regulated component before testing associations with childhood adversity. The four objectives are:
 
