@@ -1,6 +1,6 @@
 # Biological effects of early adversity in diverse population groups
 
-Analysis scripts for the MSc thesis
+Analysis scripts for the MSc thesis.
 
 The thesis compares observed and genotype-predicted DNA methylation in two cohorts of African and African American ancestry women, the Drakenstein Child Health Study (DCHS) and the Grady Trauma Project (GTP), and uses predicted methylation to remove the genetically regulated component before testing associations with childhood adversity. The four objectives are:
 
@@ -15,7 +15,7 @@ An additional analysis in DCHS relates top-ranked CpGs to the expression of near
 
 No data are included. Participant-level data stay on the UCT high-performance computing cluster under the data access agreements of each cohort.
 
-- GTP: raw EPIC IDAT files are available from the Gene Expression Omnibus (GSE132203). Phenotype and genotype data are held by the Grady Trauma Project.
+- GTP: Phenotype and raw EPIC IDAT files are available from the Gene Expression Omnibus (GSE132203).
 - DCHS: methylation, phenotype, genotype and RNA-seq data are available through the Drakenstein Child Health Study data access process.
 - Predicted methylation was generated with Understanding Society elastic-net weights.
 
