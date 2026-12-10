@@ -1,6 +1,4 @@
-## META - Part B Tables 1-5 and Part C Tables S1-S14, built from the saved results of the cohort and META scripts.
-## Run after all obj1-obj4 scripts, pilot_DCHS_EXPRESSION.R and combat_check_GTP.R. One CSV per table is written to
-## META/results/tables. Memory: ~4 GB. Runtime ~2 min.
+## META - Part B Tables 1-5 and Part C Tables S1-S14.
 
 rm(list = ls())
 gc()
