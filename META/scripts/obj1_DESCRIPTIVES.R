@@ -1,6 +1,6 @@
 ## META - Objective 1 analytic-sample characteristics by CT_harm (Part B Tables 1-2; Part C Tables S1-S3)
 ## Median (IQR, R quantile type 7) and Mann-Whitney U (wilcox.test, normal approximation with continuity correction).
-## Run after obj1_DCHS.R and obj1_GTP.R. Memory: ~8 GB. Runtime ~5 min.
+## Run after obj1_DCHS.R and obj1_GTP.R.
 
 rm(list = ls())
 gc()
