@@ -13,7 +13,7 @@ An additional analysis in DCHS relates top-ranked CpGs to the expression of near
 
 ## Data
 
-No data are included. Participant-level data stay on the UCT high-performance computing cluster under the data access agreements of each cohort.
+No data are included here.
 
 - GTP: Phenotype and raw EPIC IDAT files are available from the Gene Expression Omnibus (GSE132203).
 - DCHS: methylation, phenotype, genotype and RNA-seq data are available through the Drakenstein Child Health Study data access process.
