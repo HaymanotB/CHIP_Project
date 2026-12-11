@@ -83,8 +83,8 @@ R 4.5 or later. `install_needed_packages.R` installs the CRAN and Bioconductor p
 
 ## Acknowledgements
 
-The GTP quality-check and normalisation scripts are adapted from the PGC-PTSD EWAS EPIC QC pipeline (https://github.com/skatrinli/PGC-PTSD-EWAS-EPIC_QC).
+The quality-check, normalisation, cell-count and package-installation scripts (`PGCpipeline-*.R` and `install_needed_packages.R`) are adapted from the PGC-PTSD EWAS EPIC QC pipeline (https://github.com/skatrinli/PGC-PTSD-EWAS-EPIC_QC).
 
 ## Licence
 
-MIT. See `LICENSE`.
+MIT. See `LICENSE`. The licence does not cover the parts of the `PGCpipeline-*.R` and `install_needed_packages.R` scripts in `GTP/scripts` and `DCHS/scripts` that are adapted from the PGC-PTSD EWAS EPIC QC pipeline. Those parts remain subject to the terms of their original authors.
