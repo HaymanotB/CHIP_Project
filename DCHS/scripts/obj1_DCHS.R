@@ -74,9 +74,6 @@ print(dist_summary)
 
 # =============================================================================
 # 2. Per-sample correlation across CpGs -- SECONDARY unit of analysis.
-#    This is a different question from (1): how well prediction tracks one
-#    person's profile across CpGs, vs. how well it tracks one CpG across
-#    people. Reported separately so the two are never conflated.
 # =============================================================================
 
 per_sample_pearson <- vapply(seq_len(n_samples), function(j) {
