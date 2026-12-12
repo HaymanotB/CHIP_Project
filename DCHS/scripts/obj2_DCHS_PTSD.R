@@ -1,7 +1,6 @@
 ## DCHS - Objective 2 PTSD sensitivity: setup (4) and the three models (4a-4c); run after obj2_DCHS_EWAS.R
 ## Women with PTSD data (trauma_ptsd_broad, trauma_ptsd_strict; data dictionary 27AUG2026), probable PTSD = code 2.
 ## Specifications on this same sample: base, + PTSD (broad), + PTSD (strict), each with its own 5 SVs.
-## Memory: ~8 GB. Runtime ~15 min.
 
 rm(list = ls())
 gc()
