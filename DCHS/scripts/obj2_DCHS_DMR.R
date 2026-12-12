@@ -3,7 +3,6 @@
 ## correlation of each model's residuals. Bonferroni (p.adjust) and BH over all tests dmrff counts, per tier.
 ## Also saves a dmrff.pre object per model and tier (summary-level) for obj2_META_DMR.R.
 ## Inputs: obj2_dchs_setup.rds and obj2_dchs_<model>_all.csv from obj2_DCHS_EWAS.R.
-## Memory: ~8 GB. Runtime ~30 min.
 
 rm(list = ls())
 gc()
