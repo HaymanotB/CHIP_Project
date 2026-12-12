@@ -1,9 +1,3 @@
-
-#' I think it is good idea to make the installation and loading process easy
-#' Was 'rlang' package installed on your computer?. I got an error for ewastools without rlang,
-#' so I included rlang package to the list
-#'
-
 #' For Cran packages
 install_cran_pkgs <- function(pkgs){
   not_installed <- pkgs[!(pkgs %in% installed.packages()[,"Package"])]
