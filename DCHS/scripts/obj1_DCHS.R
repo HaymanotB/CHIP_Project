@@ -117,15 +117,6 @@ ggsave(file.path(plots_dir, "obj1_dchs_scatter_meanCpG.png"), p_scatter, width =
 
 # =============================================================================
 # 5. Bland-Altman -- per-CpG z-scored (see scale-handling note at top)
-#
-# NOTE: a per-CpG rowMeans() of the z-scored mean/diff is mathematically
-# degenerate here -- z-scoring per CpG across samples already forces every
-# row's mean to exactly 0, so averaging across samples again collapses every
-# CpG to ~0 (floating-point noise), not a real result. This computes bias and
-# 95% limits of agreement from every individual (sample, CpG) paired z-scored
-# value directly instead, which is the standard Bland-Altman output (one
-# overall bias/LOA for the matched dataset), and plots a random subsample of
-# those pairs.
 # =============================================================================
 
 obs_z  <- t(scale(t(obs)))
