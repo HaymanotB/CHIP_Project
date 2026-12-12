@@ -63,7 +63,7 @@ stopifnot(
   "CpG order mismatch after subsetting"    = identical(rownames(obs_meth_final), rownames(pred_meth_final))
 )
 
-## ---- phenotype coverage of the matched sample set (for reporting / later objectives) ----
+## ---- phenotype coverage of the matched sample ----
 pheno_matched <- DCHS_pheno[match(common_samples, DCHS_pheno$Methylation_ID), ]
 cat("Phenotype rows matched to the", length(common_samples), "analytic samples:",
     sum(!is.na(pheno_matched$Methylation_ID)), "\n")
