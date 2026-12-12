@@ -1,6 +1,5 @@
 ## DCHS - PGC pipeline script 2, Part 3: ComBat for chip and position with no protected variables (mod = NULL).
 ## Protecting CT_harm inflated the CT_harm EWAS (lambda ~1.7); see combat_check_GTP.R. Samples: women with CT_harm.
-## Memory: ~32 GB. Runtime ~30 min.
 
 rm(list = ls())
 gc()
