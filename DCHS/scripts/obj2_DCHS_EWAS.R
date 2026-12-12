@@ -3,7 +3,7 @@
 ## Covariates: Age, PC1-5, CD8T, CD4T, NK, Bcell, Mono (Neu reference) + 5 SVs (sva, CT_harm protected).
 ## Tiers from the Objective 1 per-CpG Pearson r, identical in both cohorts: r >= 0.5, r >= 0.1, all.
 ## Each model is fitted once on all CpGs; FDR (BH) within each tier.
-## Memory: ~8 GB. Runtime ~15 min.
+
 
 rm(list = ls())
 gc()
