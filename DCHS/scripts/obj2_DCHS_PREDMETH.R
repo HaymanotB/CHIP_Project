@@ -2,7 +2,6 @@
 ## Transl Psychiatry 10:38), in the well-predicted CpGs (Objective 1 Pearson r >= 0.5).
 ## Per CpG: predicted methylation ~ CT_harm + Age + PC1-5; FDR (BH). Also tests the Objective 2 primary-model assumption
 ## that the predicted component is independent of CT_harm.
-## Memory: ~4 GB. Runtime ~5 min.
 
 rm(list = ls())
 gc()
