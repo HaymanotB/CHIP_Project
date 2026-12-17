@@ -1,5 +1,3 @@
-# Only analysis scripts and repository documentation are tracked.
-# Data, results, plots and thesis documents stay out of version control.
 /*
 !/.gitignore
 !/.gitattributes
