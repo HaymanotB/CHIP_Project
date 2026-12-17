@@ -20,8 +20,7 @@
 #               proportions, cell proportions
 #   Raw overlap: 91 common samples, 122166 common CpGs
 #
-# Output (results/, NOT data/ -- this is a derived analysis object, and
-# data/ is read-only by protocol):
+# Output (results):
 #   obj1_dchs_matched_obs_pred.rds   -- list(obs, pred, samples, cpgs, pheno_matched)
 #   obj1_dchs_alignment_qc.csv       -- sample/CpG counts kept & dropped, both sides
 #
