@@ -2,7 +2,7 @@
 # DCHS - Objective 1: match observed (ComBat-adjusted) and predicted
 # methylation on samples and CpGs
 #
-# Inputs (data/, read-only):
+# Inputs:
 #   DCHS_noob_qcd_crossReactiveProbesRemoved_combat_CP.Rdata  -> beta (ComBat chip/position, no protected variables)
 #   DCHS_pred_meth.Rdata                                              -> pred_meth
 #   DCHS_phenotype.Rdata                                              -> DCHS_pheno
