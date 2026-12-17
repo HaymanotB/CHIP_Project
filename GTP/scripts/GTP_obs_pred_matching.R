@@ -2,7 +2,7 @@
 # GTP - Objective 1: match observed (ComBat-adjusted) and predicted
 # methylation on samples and CpGs
 #
-# Inputs (data/, read-only):
+# Inputs:
 #   GTP_noob_qcd_crossReactiveProbesRemoved_combat_CP.Rdata -> beta
 #       observed EPIC betas, QC-passed women, ComBat chip/position, no protected variables
 #   GTP_USoc_pred_meth.RData -> pred_meth
