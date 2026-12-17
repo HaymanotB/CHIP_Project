@@ -9,7 +9,7 @@ The thesis compares observed and genotype-predicted DNA methylation in two cohor
 3. Identify biological pathways and functions associatyed with differntially methylated CpG sites
 4.Explore whether DNA methylation mediates the relationship between childhood adversity and health outcomes
 
-An additional analysis in DCHS relates top-ranked CpGs to the expression of nearby genes.
+And an additional analysis in DCHS relates top-ranked CpGs to the expression of nearby genes.
 
 ## Data
 
